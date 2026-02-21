@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="container nav-container">
+            <h2 class="logo">Art Portfolio</h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certificates">Certificate</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+                <div class="theme-toggle" id="themeToggle">
+    🌙
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Hello, I'm <span>Artoriaa</span></h1>
+                <p>Front-End Developer who loves building clean and creative web experiences.</p>
+                <a href="#projects" class="btn">See My Skills</a>
+            </div>
+
+            <div class="hero-img">
+                <img src="img/profile.jpeg" alt="Profile">
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <div class="container reveal">
+            <h2>About Me</h2>
+            <p>I build responsive websites using HTML, CSS, and JavaScript. 
+            I focus on clean design and smooth user experience, i also have a several network devices experiences like cisco, mikrotik and fortinet</p>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+<section id="projects" class="section bg-light">
+    <div class="container">
+        <h2 class="project-toggle">Skills ▼</h2>
+
+        <div class="projects-content">
+        <div class="projects-grid">
+
+    <div class="card" onclick="toggleProject(this)">
+        <h3>Editing</h3>
+        <div class="project-detail">
+            <p>I create videos and edit pictures using Alight Motion.</p>
+        </div>
+    </div>
+
+    <div class="card" onclick="toggleProject(this)">
+        <h3>Network Engineer</h3>
+        <div class="project-detail">
+            <p>LAN cable crimping, basic configuration of routers, switches, servers, and network devices such as Cisco, Ruijie, Fortinet, and network troubleshooting.</p>
+        </div>
+    </div>
+
+    <div class="card" onclick="toggleProject(this)">
+        <h3>Frontend Dev</h3>
+        <div class="project-detail">
+            <p>Create a responsive website using HTML, CSS, and JavaScript.</p>
+        </div>
+    </div>
+
+</div>
+</section>
+
+
+<section id="certificates" class="certificates">
+    <div class="container">
+        <h2 class="section-title">Certificates</h2>
+
+        <div class="certificate-grid">
+            <div class="certificate-card">
+                <img src="img/mtcna.jpeg" alt="MTCNA Certificate">
+                <h3>MTCNA</h3>
+                <p>MikroTik Certified Network Associate</p>
+                <span class="year">2025</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+        <div class="container reveal">
+            <h2>Contact</h2>
+            <p>Email: artoriaaXpendragon@gmail.com</p>
+            <p>☎️: 0856-9378-4160</p>
+        </div>
+    </section>
+<script src="script.js"></script>
+</body>
+</html>
